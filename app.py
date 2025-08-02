@@ -37,9 +37,9 @@ def send_email():
     """
     try:
         # Extract form data from the incoming request
-        name = request.json.get('name')
-        email = request.json.get('email')
-        message = request.json.get('message')
+        name = request.form.get('name')
+        email = request.form.get('email')
+        message = request.form.get('message')
 
         # Basic validation
         if not name or not email or not message:
